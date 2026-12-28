@@ -5,7 +5,12 @@
 
 I turn scattered data and unclear requirements into things teams use: dashboards, automated reports, tested releases and, lately, GenAI tools that keep the business rules in charge. I have 4+ years of experience, an MSc in Business Analytics and Decision Sciences from the University of Leeds, and I'm based in Bengaluru.
 
-<a href="https://www.linkedin.com/in/mondalabhinav"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/mondalabhinav"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
+<a href="mailto:abhinavmondal322@gmail.com"><img src="assets/button-email.svg" height="44" alt="Email me"></a>
+
+## Results at work
+
+<img src="assets/results.svg" width="100%" alt="45% fewer recurring defects and 35% fewer manual checks at KPIT. 15% less end-of-day bakery waste and 10% fewer on-shelf gaps at Sainsbury's.">
 
 ## Projects
 
