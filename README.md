@@ -1,16 +1,30 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
+  <img src="assets/hero.webp" width="100%" alt="Abhinav Mondal, Data & Business Analyst. Points of light form the name, a data landscape, then three streams that merge into one line.">
+</picture>
 
-<!--
-**abhinav322/abhinav322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I turn scattered data and unclear requirements into things teams use: dashboards, automated reports, tested releases and, lately, GenAI tools that keep the business rules in charge. I have 4+ years of experience, an MSc in Business Analytics and Decision Sciences from the University of Leeds, and I'm based in Bengaluru.
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/mondalabhinav"><img src="assets/button-linkedin.svg" height="44" alt="LinkedIn"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+<a href="https://github.com/abhinav322/returns-copilot"><img src="assets/project-returns-copilot.svg" width="100%" alt="Returns Copilot, shown answering a return question for a sample order: GenAI customer support where business rules decide and the LLM explains. 21 of 21 intent cases routed, 90.9% top-1 policy retrieval, 26 automated tests, on small curated test sets."></a>
+
+<a href="https://github.com/abhinav322/enterprise-procurement-business-analysis"><img src="assets/project-procurement.svg" width="100%" alt="Enterprise Procurement: a business analysis case study with BRD, process maps, SQL, Power BI and an approval API. 409 requisitions, 305 purchase orders, 81.7% delivered on time. Fictional company and synthetic data."></a>
+
+<img src="assets/project-dissertation.svg" width="100%" alt="MSc dissertation: an experiment with 119 participants on how AI versus human framing affects managers' trust in recommendations, using logistic regression and ANOVA.">
+
+## Toolkit
+
+<img src="assets/toolkit.svg" width="100%" alt="Analyse: SQL, Python, Power BI, Tableau, Excel, Looker Studio. Model: forecasting, A/B testing, regression, clustering, scikit-learn. Define: BRD and FRD, user stories, BPMN, UAT, Jira, Confluence. Build: FastAPI, LangGraph, RAG, MCP, Docker, AWS, CI/CD.">
+
+## Experience
+
+- **Trading Assistant**, Sainsbury's, Leeds (2025 to 2026)
+- **Software Engineer, then Senior Software Engineer**, KPIT Technologies, Bengaluru (2021 to 2024)
+- **Core Business Head**, JASOP, an ed-tech start-up (2020 to 2021)
+
+## Activity
+
+<img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the past year, with current and longest streak">
