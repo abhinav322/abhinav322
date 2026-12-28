@@ -22,7 +22,7 @@ I turn scattered data and unclear requirements into things teams use: dashboards
 
 ## Toolkit
 
-<img src="assets/toolkit.svg" width="100%" alt="Analyse: SQL, Python, Power BI, Tableau, Excel, Looker Studio. Model: forecasting, A/B testing, regression, clustering, scikit-learn. Define: BRD and FRD, user stories, BPMN, UAT, Jira, Confluence. Build: FastAPI, LangGraph, RAG, MCP, Docker, AWS, CI/CD.">
+<img src="assets/toolkit.svg?raw=true&amp;v=contrast3" width="100%" alt="Analyse: SQL, Python, Power BI, Tableau, Excel, Looker Studio. Model: forecasting, A/B testing, regression, clustering, scikit-learn. Define: BRD and FRD, user stories, BPMN, UAT, Jira, Confluence. Build: FastAPI, LangGraph, RAG, MCP, Docker, AWS, CI/CD.">
 
 ## The voyage so far
 
