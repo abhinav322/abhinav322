@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
-  <img src="assets/hero.webp" width="100%" alt="Abhinav Mondal, Data & Business Analyst. Points of light form the name, an open sea, then a sailing ship.">
+  <img src="assets/hero.webp" width="100%" alt="Abhinav Mondal, Data & Business Analyst. Straw-hat pirate-themed banner with Luffy setting sail. MSc, University of Leeds.">
 </picture>
 
 I turn scattered data and unclear requirements into things teams use: dashboards, automated reports, tested releases and, lately, GenAI tools that keep the business rules in charge. I have 4+ years of experience, an MSc in Business Analytics and Decision Sciences from the University of Leeds, and I'm based in Bengaluru.

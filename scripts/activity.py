@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT = json.loads((ROOT / "scripts/glyphs.json").read_text(encoding="utf-8"))
-BG, LINE, INK, SOFT, ACCENT = "#0a2238", "#234a69", "#fff3d9", "#a9c4d8", "#ffb52e"
-LEVELS = ["#16395a", "#7a4a2a", "#c2602c", "#f08a2e", "#ffc545"]
+BG, LINE, INK, SOFT, ACCENT = "#102536", "#B48951", "#FFF2D3", "#D0D5C6", "#F1C365"
+LEVELS = ["#31515C", "#8D3540", "#C04843", "#E68C48", "#F1C365"]
 
 
 def text(s, x, y, size, color, w="r"):
@@ -65,7 +65,19 @@ def draw(days, empty=False):
     plural = lambda n: f"{n} day" + ("" if n == 1 else "s")
     p = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Contribution activity">',
          "<style>.c{animation:i 1s cubic-bezier(.2,.8,.2,1) backwards}@keyframes i{from{opacity:0;transform:translateY(46px)}}@media(prefers-reduced-motion:reduce){.c{animation:none}}</style>",
-         f'<rect width="1000" height="520" rx="20" fill="{BG}"/>']
+         f'<rect width="1000" height="520" rx="17" fill="{BG}"/>',
+         f'<rect x="10" y="10" width="980" height="500" rx="10" fill="none" stroke="{LINE}" stroke-width="2" opacity=".7"/>',
+         f'<rect x="18" y="18" width="964" height="484" rx="6" fill="none" stroke="#365461" stroke-width="1"/>',
+         '<path d="M31 10H969" stroke="#B72F36" stroke-width="6" stroke-linecap="round"/>',
+         f'<path d="M48 146H952" fill="none" stroke="{LINE}" stroke-width="1.5" opacity=".55"/>',
+         '<g aria-hidden="true" fill="none" stroke="#45626A" opacity=".35" stroke-width="1.4">',
+         '<path d="M35 214Q270 152 500 214T965 214M35 263Q270 201 500 263T965 263M35 312Q270 250 500 312T965 312M35 361Q270 299 500 361T965 361" stroke-dasharray="3 11"/>',
+         '</g>',
+         f'<g aria-hidden="true" transform="translate(901 204)" stroke="{LINE}" opacity=".45">',
+         '<circle r="31" fill="none" stroke-width="1.5"/><circle r="24" fill="none"/>',
+         f'<path d="M0 -39L7 -7L39 0L7 7L0 39L-7 7L-39 0L-7 -7Z" fill="{BG}" stroke-width="1.5"/>',
+         f'<path d="M0 -39L7 -7L0 0L-7 -7ZM39 0L7 7L0 0L7 -7ZM0 39L-7 7L0 0L7 7ZM-39 0L-7 -7L0 0L-7 7Z" fill="{ACCENT}" stroke="none"/>',
+         '</g>']
     if empty:
         p.append(text("Activity appears after the first update", 48, 92, 34, INK, "b"))
     else:
