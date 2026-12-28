@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.png">
-  <img src="assets/hero.webp" width="100%" alt="Abhinav Mondal, Data & Business Analyst. Points of light form the name, a data landscape, then three streams that merge into one line.">
+  <img src="assets/hero.webp" width="100%" alt="Abhinav Mondal, Data & Business Analyst. Points of light form the name, an open sea, then a sailing ship.">
 </picture>
 
 I turn scattered data and unclear requirements into things teams use: dashboards, automated reports, tested releases and, lately, GenAI tools that keep the business rules in charge. I have 4+ years of experience, an MSc in Business Analytics and Decision Sciences from the University of Leeds, and I'm based in Bengaluru.
@@ -24,12 +24,16 @@ I turn scattered data and unclear requirements into things teams use: dashboards
 
 <img src="assets/toolkit.svg" width="100%" alt="Analyse: SQL, Python, Power BI, Tableau, Excel, Looker Studio. Model: forecasting, A/B testing, regression, clustering, scikit-learn. Define: BRD and FRD, user stories, BPMN, UAT, Jira, Confluence. Build: FastAPI, LangGraph, RAG, MCP, Docker, AWS, CI/CD.">
 
-## Experience
+## The voyage so far
+
+<img src="assets/voyage.svg" width="100%" alt="Career map. JASOP, Andaman Islands, 2020 to 2021. KPIT, Bengaluru, 2021 to 2024. MSc, University of Leeds, 2024 to 2025. Sainsbury's, Leeds, 2025 to 2026. Next adventure marked with an X.">
 
 - **Trading Assistant**, Sainsbury's, Leeds (2025 to 2026)
 - **Software Engineer, then Senior Software Engineer**, KPIT Technologies, Bengaluru (2021 to 2024)
 - **Core Business Head**, JASOP, an ed-tech start-up (2020 to 2021)
 
-## Activity
+## Captain's log
 
 <img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the past year, with current and longest streak">
+
+<img src="assets/footer.svg" width="100%" alt="A small ship sailing at sunset. Thanks for coming aboard.">
