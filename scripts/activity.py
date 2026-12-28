@@ -10,8 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT = json.loads((ROOT / "scripts/glyphs.json").read_text(encoding="utf-8"))
-BG, LINE, INK, SOFT, ACCENT = "#0e2320", "#23423c", "#f4efe2", "#a9bdb4", "#ffb52e"
-LEVELS = ["#1a3530", "#5c4a1f", "#96701f", "#cf9526", "#ffb52e"]
+BG, LINE, INK, SOFT, ACCENT = "#0a2238", "#234a69", "#fff3d9", "#a9c4d8", "#ffb52e"
+LEVELS = ["#16395a", "#7a4a2a", "#c2602c", "#f08a2e", "#ffc545"]
 
 
 def text(s, x, y, size, color, w="r"):
