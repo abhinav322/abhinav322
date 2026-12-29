@@ -14,7 +14,9 @@ I turn scattered data and unclear requirements into things teams use: dashboards
 
 ## Projects
 
-<a href="https://github.com/abhinav322/returns-copilot"><img src="assets/project-returns-copilot.svg" width="100%" alt="Returns Copilot, shown answering a return question for a sample order: GenAI customer support where business rules decide and the LLM explains. 21 of 21 intent cases routed, 90.9% top-1 policy retrieval, 26 automated tests, on small curated test sets."></a>
+<a href="https://github.com/abhinav322/returns-copilot"><img src="assets/project-returns-copilot.svg?raw=true&amp;v=demo1" width="100%" alt="Returns Copilot, shown answering a return question for a sample order: GenAI customer support where business rules decide and the LLM explains. 21 of 21 intent cases routed, 90.9% top-1 policy retrieval, 26 automated tests, on small curated test sets."></a>
+
+**▶ [Try the live demo](https://abhinav322.github.io/returns-copilot/)** · [View the code](https://github.com/abhinav322/returns-copilot)
 
 <a href="https://github.com/abhinav322/enterprise-procurement-business-analysis"><img src="assets/project-procurement.svg" width="100%" alt="Enterprise Procurement: a business analysis case study with BRD, process maps, SQL, Power BI and an approval API. 409 requisitions, 305 purchase orders, 81.7% delivered on time. Fictional company and synthetic data."></a>
 
