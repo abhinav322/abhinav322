@@ -20,6 +20,8 @@ I turn scattered data and unclear requirements into things teams use: dashboards
 
 <a href="https://github.com/abhinav322/enterprise-procurement-business-analysis"><img src="assets/project-procurement.svg" width="100%" alt="Enterprise Procurement: a business analysis case study with BRD, process maps, SQL, Power BI and an approval API. 409 requisitions, 305 purchase orders, 81.7% delivered on time. Fictional company and synthetic data."></a>
 
+**▶ [Try the live demo](https://abhinav322.github.io/enterprise-procurement-business-analysis/)** · [View the code](https://github.com/abhinav322/enterprise-procurement-business-analysis)
+
 <img src="assets/project-dissertation.svg" width="100%" alt="MSc dissertation: an experiment with 119 participants on how AI versus human framing affects managers' trust in recommendations, using logistic regression and ANOVA.">
 
 ## Toolkit
